@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ServiceSentinel.Checks/ServiceSentinel.Checks.csproj" />
+    <Project Path="src/ServiceSentinel.Core/ServiceSentinel.Core.csproj" />
+    <Project Path="src/ServiceSentinel.Notifications/ServiceSentinel.Notifications.csproj" />
+    <Project Path="src/ServiceSentinel.Ovh/ServiceSentinel.Ovh.csproj" />
+    <Project Path="src/ServiceSentinel.Storage/ServiceSentinel.Storage.csproj" />
+    <Project Path="src/ServiceSentinel.Worker/ServiceSentinel.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ServiceSentinel.Core.Tests/ServiceSentinel.Core.Tests.csproj" />
+    <Project Path="tests/ServiceSentinel.Ovh.Tests/ServiceSentinel.Ovh.Tests.csproj" />
+  </Folder>
+</Solution>
